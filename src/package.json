@@ -1,0 +1,16 @@
+{
+  "name": "nejsem-lednicka",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test ../test/*.test.js",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/grandstander": "^5.3.1",
+    "@fontsource-variable/onest": "^5.3.2",
+    "esbuild": "^0.28.2",
+    "peerjs": "^1.5.5"
+  },
+  "type": "module",
+  "private": "true"
+}
