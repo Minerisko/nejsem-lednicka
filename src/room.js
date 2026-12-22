@@ -1,5 +1,5 @@
 // Průběh hry. Běží jen u hostitele; ostatní dostávají přes view() to, co smí vědět.
-import { THINGS, QUESTIONS, Q_BY_ID, truth } from "./data.js";
+import { THINGS, QUESTIONS, Q_BY_ID, print, truth } from "./data.js";
 
 export const MAX = 8;
 export const PER_ROUND = 5;
@@ -116,7 +116,9 @@ export class Room {
     for (let i = 0; i < 40; i++) {
       const fresh = shuffle(THINGS.filter((t) => !s.seen.includes(t.id)), this.rnd);
       const old = shuffle(THINGS.filter((t) => s.seen.includes(t.id)), this.rnd);
-      const board = shuffle([...fresh, ...old].slice(0, n), this.rnd).map((t) => t.id);
+      const prints = new Set();
+      const unique = [...fresh, ...old].filter((t) => !prints.has(print[t.id]) && prints.add(print[t.id]));
+      const board = shuffle(unique.slice(0, n), this.rnd).map((t) => t.id);
       const count = usable(board, s.used).length;
       if (!best || count > best.count) best = { board, count };
       if (count >= PER_ROUND * 3 + 2) break;

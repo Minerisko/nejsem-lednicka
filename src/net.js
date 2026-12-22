@@ -1,7 +1,7 @@
 import { Peer } from "peerjs";
 import { Room } from "./room.js";
 
-const PREFIX = "nejsem-lednicka-1-";
+const PREFIX = "nejsem-lednicka-2-";
 const ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 export const cleanCode = (c) => String(c ?? "").toUpperCase().replace(/[^A-Z]/g, "").slice(0, 4);
 const newCode = () => Array.from(crypto.getRandomValues(new Uint32Array(4)), (v) => ALPHABET[v % ALPHABET.length]).join("");

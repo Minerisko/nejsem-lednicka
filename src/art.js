@@ -11,6 +11,8 @@ const DRAWN = {
   mikrovlnka: svg(`<rect x="2" y="9" width="36" height="23" rx="3" fill="#e8edf0" ${K}/><rect x="6" y="13" width="19" height="15" rx="2" fill="#ffd65a" ${K}/><path d="M31 15v.1M31 20v.1M30 27h3" ${K}/>`),
   hromosvod: svg(`<path d="M5 37V25l12-9 12 9v12z" fill="#f2a48f" ${K}/><path d="M17 16V5" fill="none" ${K}/><path d="M31 2l-9 10h6l-5 9 12-12h-6l5-7z" fill="#ffd65a" ${K}/>`),
   zapalky: svg(`<path d="M13 19 11 6M20 19V5M27 19l2-13" fill="none" stroke="#c99a5b" stroke-width="3"/><path d="M11 7v-1M20 6V5M29 7V6" stroke="#f0493e" stroke-width="6" stroke-linecap="round"/><rect x="5" y="18" width="30" height="17" rx="2" fill="#2f6fd0" ${K}/><path d="M5 30h30" ${K}/>`),
+  lentilka: svg(`<ellipse cx="13" cy="14" rx="10" ry="8" fill="#f0493e" ${K}/><ellipse cx="28" cy="20" rx="10" ry="8" fill="#ffd65a" ${K}/><ellipse cx="15" cy="29" rx="10" ry="8" fill="#2f6fd0" ${K}/><path d="M8 12c1-2 3-3 5-3M23 18c1-2 3-3 5-3M10 27c1-2 3-3 5-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>`),
+  remoska: svg(`<path d="M6 21h28l-3 13H9z" fill="#c9d2d6" ${K}/><path d="M5 21c0-9 7-12 15-12s15 3 15 12z" fill="#fff" ${K}/><path d="M16 9V5h8v4M2 25h4M34 25h4" fill="none" ${K}/><circle cx="20" cy="15" r="2.500" fill="#f0493e"/>`),
   rubik: svg(`<rect x="5" y="5" width="30" height="30" rx="3" fill="#12332b"/>${["#f0493e", "#fff", "#2a9147", "#ffd65a", "#2f6fd0", "#f0493e", "#fff", "#ff8a24", "#ffd65a"].map((c, i) => `<rect x="${7.5 + (i % 3) * 8.7}" y="${7.5 + Math.floor(i / 3) * 8.7}" width="7.4" height="7.4" rx="1.2" fill="${c}"/>`).join("")}`),
 };
 export const icon = (id) => {

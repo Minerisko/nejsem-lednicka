@@ -19,6 +19,14 @@ test("data: věci mají jedinečná jména a otázky dávají smysl", () => {
     for (const t of THINGS) n[[true, false, null].indexOf(truth(q.id, t.id))]++;
     assert.ok(n[0] >= 2 && n[1] >= 2, q.id + n);
   }
+  // Značky u věcí musí mířit na existující otázky se seznamem a neodporovat si.
+  const lists = QUESTIONS.filter((q) => q.test.list).map((q) => q.id);
+  for (const t of THINGS) for (const tag of t.tags) {
+    assert.ok(lists.includes(tag.replace("?", "")), `${t.id}: ${tag}`);
+    assert.ok(tag[0] !== "?" || !t.tags.includes(tag.slice(1)), `${t.id}: ${tag} dvakrát`);
+  }
+  assert.equal(new Set(THINGS.map((t) => t.id)).size, THINGS.length);
+  assert.equal(truth("srst", "vlk"), true);
   assert.equal(truth("eiffelovka", "eiffel"), null);
   assert.equal(truth("mladata", "zralok"), true);
   assert.equal(truth("pyramidy", "bumerang"), true);

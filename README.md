@@ -4,7 +4,7 @@ Vědomostní schovávaná do prohlížeče pro 2 až 8 kámošů. Každý sedí 
 
 ## Pravidla
 
-- **Tajná věc:** všichni vidí stejný seznam 12 až 16 věcí, ale jen ty víš, která jsi.
+- **Tajná věc:** všichni vidí stejný seznam 12 až 16 věcí (celkem jich je přes 200), ale jen ty víš, která jsi.
 - **Otázka:** hráči se střídají ve výběru, třeba „Existovalo něco takového už za Karla IV.?“ nebo „Rodí to živá mláďata?“. Každý si stoupne podle své věci. Pravda je za 20 bodů, lež nebo neznalost za −20. Kdo stál špatně, se ukáže až na konci kola.
 - **Lov:** kdo první správně otevře cizí krabici, dostane 150 bodů, s každou další otázkou méně (nejmíň 70). Omyl stojí 40 bodů a obviněný dostane 30.
 - **Schovávání:** každá přežitá otázka je za 15 bodů, celé kolo ještě za 40.
